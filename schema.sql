@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS scores (
+ alias TEXT NOT NULL, kind TEXT NOT NULL, score INTEGER NOT NULL, total INTEGER NOT NULL,
+ stamp INTEGER NOT NULL, attempt INTEGER NOT NULL, UNIQUE(alias,kind,attempt)
+);

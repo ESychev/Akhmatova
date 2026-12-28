@@ -1,0 +1,104 @@
+@font-face{font-family:Caveat;src:url(script.ttf)}
+:root{--wine:#803349;--rule:#d6c4ae;--cream:#fffbf3}
+[hidden]{display:none!important}
+#museum,.hall,.section,#chat{scroll-margin-top:76px}
+.koi-nav{scrollbar-width:thin}
+#mast{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#57283b;margin:-9px 0 18px}
+#mast b{font:32px/1.1 Caveat,Georgia}
+#mast small,.eyebrow{font:600 11px/1.5 Arial;text-transform:uppercase;letter-spacing:.15em;color:var(--wine)}
+.hall{padding:clamp(16px,4vw,42px);margin:0 0 30px;border:1px solid var(--rule);border-radius:6px;background:var(--cream);box-shadow:0 12px 32px #39251f0d;color:#33252b;font:18px/1.5 Georgia}
+.hall h2,.hall h3{font:normal clamp(28px,3vw,40px)/1.2 Georgia;text-align:left;letter-spacing:0;margin:10px 0 14px;text-transform:none}
+.hall h3{font-size:25px}
+.hall h2:after,.hall h2:before{display:none}
+.tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:16px 0}
+.hall :is(button,select,input:not([type=radio],[type=range]),textarea),#loop,.profile input,#shelf button{font:15px/1.3 Georgia;border:1px solid var(--rule);background:#fffaf0;color:#5d2738;border-radius:6px;padding:10px 14px;max-width:100%;min-width:0}
+.hall button,#loop,#shelf button{cursor:pointer}
+.hall button:hover,.hall button[aria-pressed=true],#loop[aria-pressed=true],#grade,#tutor,#pdf,#generate,#start,#story button{background:var(--wine);color:white}
+.hall button:disabled{opacity:.65;cursor:default}
+.hall small,#shelf,.profile{font:13px/1.5 Arial;color:#655657}
+.hall a,#shelf a,#archive a,.reading a{color:#7c3042;text-underline-offset:3px}
+.hall input,.profile input{accent-color:var(--wine);vertical-align:middle}
+#room{aspect-ratio:2.12;position:relative;overflow:hidden;background:#3c2825 url(city.jpg) center/cover;border-radius:6px}
+#stage,#stage canvas,#pins{position:absolute;inset:0;width:100%;height:100%}
+#pins{pointer-events:none}
+#pins button{position:absolute;transform:translate(-50%,-50%);pointer-events:auto;border-radius:50%;background:#fff8dbed;border:1px solid #c79754;box-shadow:0 0 0 5px #fff9df44,0 2px 6px #19100ccc;color:#401c25;padding:0;width:30px;height:30px;font:bold 15px Georgia}
+#pins button:hover,#pins button[aria-pressed=true]{background:#7d2c42;color:white}
+#objects{gap:6px;justify-content:center}
+#objects button{border-radius:25px;padding:8px 13px}
+.leaf,#riddle{padding:20px clamp(14px,3vw,30px);border-left:3px solid #a57149;background:#f6eddf;margin:18px 0;white-space:pre-line;overflow-wrap:anywhere}
+.leaf h3{margin-top:0}
+#story img{width:min(300px,100%);max-height:240px;object-fit:contain;display:block;margin:14px auto}
+.turn{animation:turn .52s ease-out;transform-origin:left}
+@keyframes turn{from{transform:perspective(1000px) rotateY(-32deg);opacity:.45}}
+#epoch{display:grid;grid-template-columns:26% 1fr;gap:26px;margin-top:28px;align-items:center}
+#eraPhoto{display:block;width:100%;height:230px;object-fit:contain;background:#302425}
+#travel,#essay{width:100%}
+#essay{font-size:18px;resize:vertical}
+#epoch p{margin-top:16px}
+.meter{height:5px;background:#e6d6bf;margin:24px 0}
+#fill{height:100%;background:var(--wine);transition:width .5s}
+#fragments{font:34px/1.3 Caveat,Georgia;color:#57394d;min-height:45px;margin:15px 0}
+#award{margin:20px auto}
+#paper fieldset{padding:16px 0;border:0;border-bottom:1px solid var(--rule);margin-top:20px}
+#paper legend{font-weight:bold}
+#paper label{display:block;cursor:pointer;padding:6px 12px}
+#paper input{margin-right:9px}
+.hit{background:#d9ebd6}.miss{background:#f4d6d4}
+#minutes{width:84px}
+#clock{font-size:26px;font-variant-numeric:tabular-nums}
+#stats{overflow:auto;max-height:320px}
+#stats table{width:100%;border-collapse:collapse;font:15px Arial}
+#stats td,#stats th{text-align:left;padding:9px;border-bottom:1px solid var(--rule)}
+.board .page{max-width:1550px}
+.board #paper,.board .hall p,.board .chat-msg,.board .era-content,.board .quiz-opt{font-size:clamp(22px,2.15vw,38px)}
+.board #chatLog{height:380px}
+.board .hall button{font-size:20px}
+.board #clock{position:fixed;right:8px;bottom:8px;background:#401e2c;color:#fff5df;padding:10px;z-index:300}
+#archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(175px,100%),1fr));gap:14px;margin:20px 0}
+#archive img{width:100%;height:205px;object-fit:contain;background:#35252c}
+#archive a{font-size:15px;display:block}
+#shelf{margin-top:8px}
+#shelf button,#loop{padding:6px 10px;font-size:13px}
+.profile{margin:14px 0}
+.profile input{width:auto}
+#chat figure{align-self:start;height:100%;max-height:775px}
+#chat .salon{padding:24px 30px}
+#chat details{margin-top:8px}
+#chat #status{min-height:1em}
+#chatLog .reading{font:12px/1.35 Arial;color:#725853}
+#chatLog .reading a{margin-left:5px}
+#chatLog{height:217px}
+#chat figcaption{bottom:12%}
+#chat .audioBar{margin-top:10px;flex-wrap:wrap}
+#chat details .profile input[type=checkbox]{display:inline}
+#chat .chat-chip{padding:6px 9px}
+.evening{background:#251e26;color:#e5ceb5}
+.evening #mast,.evening #mast small{color:#f8e2be}
+.evening .section,.evening .hall,.evening #chat{background:#f1e0c8;color:#31232a}
+@media(max-width:760px){
+ #mast small{display:none}#mast{margin:0 0 14px}#mast b{font-size:26px}
+ #epoch{grid-template-columns:1fr;gap:14px}#eraPhoto{height:170px}
+ #chat figure{height:180px}#chat figcaption{bottom:30%}#chat .salon{padding:14px}
+ #room{margin:0 -12px}#pins button{width:23px;height:23px;font-size:12px}
+ .tools{gap:7px}#objects button{font-size:14px;padding:7px 9px}
+ .hall{font-size:17px}#chatLog{height:190px}
+}
+@media print{
+ body.printing *{visibility:hidden}body.printing #paper,body.printing #paper *{visibility:visible}
+ body.printing #paper{position:absolute;inset:0;font:14px Georgia;color:black}
+ body.printing #paper fieldset{break-inside:avoid;margin:6px;padding:4px}
+ body.printing #paper label{padding:2px;background:white}
+ body.printing #paper input{opacity:0}
+ body.printing #paper:before{content:'Анна Ахматова    •    Контрольная работа     ________________';font-size:18px}
+ body.printing .page>*:not(#museum),body.printing #museum>*:not(#teacher),body.printing #teacher>*:not(#paper),body.printing body>nav,body.printing .koi-nav{display:none}
+}
+#room,#story,#riddle{scroll-margin-top:72px}
+#fragments span{display:inline-block;white-space:pre;animation:writing 1.05s ease both}
+@keyframes writing{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+#chat figure{max-height:760px}
+@media(min-width:761px){#chat figure{position:sticky;top:0}}
+#chat .reading details{font-size:12px;border:0;padding:0}
+#chat .reading summary{cursor:pointer;color:var(--wine)}
+#teacher #stats p{font-size:15px}
+@media(max-width:760px){#chat figure{max-height:180px}}
+@media print{body.printing .page,body.printing #teacher,body.printing #museum{margin:0!important;padding:0!important;position:static!important;box-shadow:none!important;border:0!important}body.printing #paper{background:white;line-height:1.25}}
